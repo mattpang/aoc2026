@@ -15,11 +15,10 @@ def find_squares(grid:str)->int:
             if c=='#':
                 # now look for squares
                 for n in range(1,gsize-max(x,y)):
-                    if grid[x+n][y+n]=='#' and grid[y+n][x]=='#' and grid[y][x+n]=='#':
-                        print(x,y)
+                    if grid[y+n][x+n]=='#' and grid[y+n][x]=='#' and grid[y][x+n]=='#':
                         tally+=1
-    print()
-    print('\n'.join(grid),tally)
+    # print()
+    # print('\n'.join(grid),tally)
     return tally
 
 
