@@ -29,10 +29,7 @@ def find_smallest_pattern(pattern: str):
 
 
 def part1(data):
-    tally = 0
-    for i, row in enumerate(data):
-        ans = find_smallest_pattern(row)
-        tally += ans
+    tally= sum([find_smallest_pattern(row) for row in data])
     print(tally)
     return tally
 
