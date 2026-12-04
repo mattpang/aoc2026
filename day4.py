@@ -1,5 +1,3 @@
-from itertools import permutations
-
 example_data = """rgbrgbrgbr
 ?rv
 o??v???y
